@@ -1,0 +1,1 @@
+Information systems analysis and design is a process of divide and conquer for the purpose of creating artifacts that allow you to do activities in new or improved ways.
